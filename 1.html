@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Event Bubbling & Capturing</title>
+  <style>
+    div {
+      padding: 20px;
+      border: 2px solid black;
+      margin: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Capturing & Bubbling Demo</h2>
+
+  <div id="grandparent">
+    Grandparent
+    <div id="parent">
+      Parent
+      <div id="child">
+        Child
+      </div>
+    </div>
+  </div>
+
+  <script src="script1.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Event Delegation & Propagation</title>
+  <style>
+    .box {
+      padding: 20px;
+      border: 2px solid black;
+      margin: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Event Delegation with Propagation Test</h2>
+
+  <div id="grandparent" class="box">
+    Grandparent
+    <div id="parent" class="box">
+      Parent
+      <button id="child">Child Button</button>
+    </div>
+  </div>
+
+  <script src="script2.js"></script>
+</body>
+</html>
